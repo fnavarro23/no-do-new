@@ -9,14 +9,16 @@ interface ProductGalleryProps {
 }
 
 export default function ProductGallery({ images, productName }: ProductGalleryProps) {
+  // Si no hay imágenes, usa un placeholder
+  const safeImages = images && images.length > 0 ? images : ["/placeholder.svg"]
   const [currentImage, setCurrentImage] = useState(0)
 
   const nextImage = () => {
-    setCurrentImage((prev) => (prev + 1) % images.length)
+    setCurrentImage((prev) => (prev + 1) % safeImages.length)
   }
 
   const prevImage = () => {
-    setCurrentImage((prev) => (prev - 1 + images.length) % images.length)
+    setCurrentImage((prev) => (prev - 1 + safeImages.length) % safeImages.length)
   }
 
   return (
@@ -24,13 +26,13 @@ export default function ProductGallery({ images, productName }: ProductGalleryPr
       {/* Imagen principal */}
       <div className="relative aspect-[4/5] bg-gray-100 overflow-hidden group">
         <img
-          src={images[currentImage] || "/placeholder.svg"}
+          src={safeImages[currentImage] || "/placeholder.svg"}
           alt={`${productName} - Vista ${currentImage + 1}`}
           className="w-full h-full object-cover"
         />
         
         {/* Controles de navegación */}
-        {images.length > 1 && (
+        {safeImages.length > 1 && (
           <>
             <button
               onClick={prevImage}
@@ -48,9 +50,9 @@ export default function ProductGallery({ images, productName }: ProductGalleryPr
         )}
 
         {/* Indicadores */}
-        {images.length > 1 && (
+        {safeImages.length > 1 && (
           <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex space-x-2">
-            {images.map((_, index) => (
+            {safeImages.map((_, index) => (
               <button
                 key={index}
                 onClick={() => setCurrentImage(index)}
@@ -64,9 +66,9 @@ export default function ProductGallery({ images, productName }: ProductGalleryPr
       </div>
 
       {/* Miniaturas */}
-      {images.length > 1 && (
+      {safeImages.length > 1 && (
         <div className="grid grid-cols-4 gap-2">
-          {images.map((image, index) => (
+          {safeImages.map((image, index) => (
             <button
               key={index}
               onClick={() => setCurrentImage(index)}

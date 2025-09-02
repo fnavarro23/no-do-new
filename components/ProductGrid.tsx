@@ -6,7 +6,7 @@ import Link from "next/link"
 const products = [
   {
     id: 1,
-    name: "CAMISETA NO-DOS CLASSIC",
+    name: "CAMISETA NO-DOS CLASSIC BLANCA",
     price: "$30",
     image:
       "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20250806-WA0003.jpg-jHcuHMRBm0gKpDrEWPnMpXYBcQNolf.jpeg",
@@ -14,42 +14,18 @@ const products = [
   },
   {
     id: 2,
-    name: "SUDADERA COLLECTIVE",
+    name: "CAMISETA NO-DOS CLASSIC NEGRA",
     price: "$30",
     image:
       "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20250821-WA0005.jpg-57ndRiHzAzXTyiTYNNn0EATSJU9Qxn.jpeg",
-    category: "sudaderas",
+    category: "camisetas",
   },
   {
     id: 3,
-    name: "CAMISETA SPLASH DESIGN",
+    name: "CAMISETA DEPORTIVA NO-DOS BLACK",
     price: "$30",
     image:
       "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20250806-WA0002.jpg-pw6RiCZttd5NSpQpsL1hSvwrlTMtUg.jpeg",
-    category: "camisetas",
-  },
-  {
-    id: 4,
-    name: "CAMISETA OVERSIZED",
-    price: "$30",
-    image:
-      "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20250821-WA0004.jpg-Y7QSm1lljbW9miaOIEVhXXjiDHOU6q.jpeg",
-    category: "camisetas",
-  },
-  {
-    id: 5,
-    name: "CAMISETA COLLECTIVE DETAIL",
-    price: "$30",
-    image:
-      "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20250821-WA0009.jpg-c880oTlTjqYpPb33VRCYCj1ts2FKvE.jpeg",
-    category: "camisetas",
-  },
-  {
-    id: 6,
-    name: "CAMISETA GRUPO EDITION",
-    price: "$30",
-    image:
-      "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20250821-WA0003.jpg-hvhCEeGpDdT31oUJu1l3KU2xAjTDX8.jpeg",
     category: "camisetas",
   },
 ]

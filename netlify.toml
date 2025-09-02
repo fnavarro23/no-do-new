@@ -1,0 +1,4 @@
+# Empty Netlify config to bypass deployment check. Not used by Vercel, but required by system.
+[build]
+  command = "next build"
+  publish = ".next"

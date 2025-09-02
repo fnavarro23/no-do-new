@@ -20,27 +20,7 @@ const beginningsProducts = [
     image:
       "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20250821-WA0010.jpg-cnEkZeupvuXqIRcdCgeLJrvr5kyJeP.jpeg",
   },
-  {
-    id: 4,
-    name: "CAMISETA LOGO SMALL",
-    price: "$30",
-    image:
-      "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20250821-WA0006.jpg-SvEn1pLFVC3Km9nZR6IDiEv2t2YepW.jpeg",
-  },
-  {
-    id: 5,
-    name: "CAMISETA COLLECTIVE DETAIL",
-    price: "$30",
-    image:
-      "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20250806-WA0006.jpg-QUbCd0nRUTUQpCMXcKWoHpROP1AKFC.jpeg",
-  },
-  {
-    id: 6,
-    name: "CAMISETA GRAPHIC TEE",
-    price: "$30",
-    image:
-      "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20250806-WA0002.jpg-pw6RiCZttd5NSpQpsL1hSvwrlTMtUg.jpeg",
-  },
+  
 ]
 
 export default function BeginningsSection() {

@@ -1,19 +1,7 @@
 export default function Footer() {
   const footerSections = {
     shop: [
-      { name: 'Camisetas', href: '#' },
-      { name: 'Sudaderas', href: '#' },
-      { name: 'Accesorios', href: '#' }
-    ],
-    company: [
-      { name: 'Sobre Nosotros', href: '#' },
-      { name: 'Contacto', href: '#' },
-      { name: 'Colaboraciones', href: '#' }
-    ],
-    support: [
-      { name: 'FAQ', href: '#' },
-      { name: 'Envíos', href: '#' },
-      { name: 'Devoluciones', href: '#' }
+      
     ]
   }
 
@@ -27,48 +15,6 @@ export default function Footer() {
             <p className="text-sm text-gray-600 leading-relaxed">
               Ropa urbana exclusiva que define tu estilo único y auténtico.
             </p>
-          </div>
-
-          {/* Shop */}
-          <div>
-            <h4 className="text-sm font-medium text-black mb-4 tracking-wide">TIENDA</h4>
-            <ul className="space-y-2">
-              {footerSections.shop.map((link) => (
-                <li key={link.name}>
-                  <a href={link.href} className="text-sm text-gray-600 hover:text-black transition-colors">
-                    {link.name}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Company */}
-          <div>
-            <h4 className="text-sm font-medium text-black mb-4 tracking-wide">EMPRESA</h4>
-            <ul className="space-y-2">
-              {footerSections.company.map((link) => (
-                <li key={link.name}>
-                  <a href={link.href} className="text-sm text-gray-600 hover:text-black transition-colors">
-                    {link.name}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Support */}
-          <div>
-            <h4 className="text-sm font-medium text-black mb-4 tracking-wide">SOPORTE</h4>
-            <ul className="space-y-2">
-              {footerSections.support.map((link) => (
-                <li key={link.name}>
-                  <a href={link.href} className="text-sm text-gray-600 hover:text-black transition-colors">
-                    {link.name}
-                  </a>
-                </li>
-              ))}
-            </ul>
           </div>
         </div>
 

@@ -21,6 +21,11 @@ interface ProductDetailProps {
 }
 
 export default function ProductDetail({ product }: ProductDetailProps) {
+  // Valores por defecto para evitar errores si faltan datos
+  const images = product.images && product.images.length > 0 ? product.images : ["/placeholder.svg"]
+  const sizes = product.sizes && product.sizes.length > 0 ? product.sizes : ["Única"]
+  const details = product.details && product.details.length > 0 ? product.details : ["Sin detalles"]
+
   const [selectedSize, setSelectedSize] = useState<string>("")
   const [quantity, setQuantity] = useState(1)
   const [isWishlisted, setIsWishlisted] = useState(false)
@@ -56,7 +61,7 @@ export default function ProductDetail({ product }: ProductDetailProps) {
         <div className="grid lg:grid-cols-2 gap-16">
           {/* Galería de imágenes */}
           <div>
-            <ProductGallery images={product.images} productName={product.name} />
+            <ProductGallery images={images} productName={product.name} />
           </div>
 
           {/* Información del producto */}
@@ -76,7 +81,7 @@ export default function ProductDetail({ product }: ProductDetailProps) {
             <div>
               <h3 className="text-sm font-medium text-black mb-4 tracking-wide">TALLA</h3>
               <div className="flex flex-wrap gap-2">
-                {product.sizes.map((size) => (
+                {sizes.map((size) => (
                   <button
                     key={size}
                     onClick={() => setSelectedSize(size)}
@@ -118,7 +123,7 @@ export default function ProductDetail({ product }: ProductDetailProps) {
                 onClick={handleAddToCart}
                 className="w-full bg-black text-white py-4 text-sm font-medium tracking-wider hover:bg-gray-800 transition-colors"
               >
-                AGREGAR AL CARRITO
+                PEDIR
               </button>
 
               <div className="flex gap-4">
@@ -148,21 +153,6 @@ export default function ProductDetail({ product }: ProductDetailProps) {
                   </li>
                 ))}
               </ul>
-            </div>
-
-            {/* Información de envío */}
-            <div className="border-t border-gray-200 pt-8">
-              <div className="space-y-4 text-sm text-gray-600">
-                <div>
-                  <strong className="text-black">Envío gratuito</strong> en compras superiores a $80.000
-                </div>
-                <div>
-                  <strong className="text-black">Entrega:</strong> 2-5 días hábiles
-                </div>
-                <div>
-                  <strong className="text-black">Devoluciones:</strong> 30 días para cambios y devoluciones
-                </div>
-              </div>
             </div>
           </div>
         </div>
